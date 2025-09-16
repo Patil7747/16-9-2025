@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Frequency Count</title>
+</head>
+<body>
+  <script>
+    let arr = [1, 2, 2, 3, 3, 3, 4];
+    let freq = {}; 
+
+    arr.forEach(num => freq[num] = (freq[num] || 0) + 1);
+
+    let output = "Frequencies:<br>";
+    for (let key in freq) {
+      output += key + ": " + freq[key] + "<br>";
+    }
+
+    document.write(output);
+  </script>
+</body>
+</html>

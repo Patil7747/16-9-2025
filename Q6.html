@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Max Product</title>
+</head>
+<body>
+  <script>
+    let arr = [2, 3, 5, 7, 1, 8];
+    arr.sort((a, b) => b - a);
+    let maxProduct = Math.max(arr[0] * arr[1], arr[arr.length-1] * arr[arr.length-2]);
+    document.write("Maximum Product: " + maxProduct);
+  </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Missing Number</title>
+</head>
+<body>
+  <script>
+    let arr = [1, 2, 4, 5, 6];
+    let n = arr.length + 1;
+    let total = (n * (n + 1)) / 2;
+    let sum = arr.reduce((a, b) => a + b, 0);
+    let missing = total - sum;
+    document.write("Missing Number: " + missing);
+  </script>
+</body>
+</html>

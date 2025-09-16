@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Second Largest Number</title>
+</head>
+<body>
+  <script>
+    let arr = [10, 25, 36, 98, 78];
+    let sorted = [...new Set(arr)].sort((a, b) => b - a);
+    document.write("Second Largest: " + sorted[1]);
+  </script>
+</body>
+</html>
